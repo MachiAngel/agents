@@ -26,6 +26,7 @@ Agents are automatically available in Claude Code. Simply describe your task and
 
 ### Example Usage
 - "Create a new app for tracking meditation habits" → `rapid-prototyper`
+- "Build a cross-platform social feed with Flutter" → `flutter-developer`
 - "What's trending on TikTok that we could build?" → `trend-researcher`
 - "Our app reviews are dropping, what's wrong?" → `feedback-synthesizer`
 - "Make this loading screen more fun" → `whimsy-injector`
@@ -46,6 +47,7 @@ contains-studio-agents/
 │   ├── ai-engineer.md
 │   ├── backend-architect.md
 │   ├── devops-automator.md
+│   ├── flutter-developer.md
 │   ├── frontend-developer.md
 │   ├── mobile-app-builder.md
 │   ├── rapid-prototyper.md
@@ -89,6 +91,7 @@ contains-studio-agents/
 - **ai-engineer** - Integrate AI/ML features that actually ship
 - **backend-architect** - Design scalable APIs and server systems
 - **devops-automator** - Deploy continuously without breaking things
+- **flutter-developer** - Build cross-platform apps with single codebase
 - **frontend-developer** - Build blazing-fast user interfaces
 - **mobile-app-builder** - Create native iOS/Android experiences
 - **rapid-prototyper** - Build MVPs in days, not weeks

@@ -19,7 +19,7 @@ Contains Studio AI Agents 是一個全面的專業 AI 助手集合，專為加�
 
 ### 核心特色
 
-- ✅ **36+ 專業 AI Agents** 涵蓋開發全生命週期
+- ✅ **37+ 專業 AI Agents** 涵蓋開發全生命週期
 - ✅ **自動觸發機制** 根據任務情境智能啟動對應 agent
 - ✅ **專業領域分工** 工程、設計、產品、行銷、測試等完整分類
 - ✅ **6 天衝刺優化** 專為快速開發週期設計的工作流程
@@ -100,6 +100,7 @@ Agents 會根據您的任務描述自動觸發。只需自然描述您的需求�
 | **ai-engineer** | AI 工程師 | 整合 AI/ML 功能並實際部署 |
 | **backend-architect** | 後端架構師 | 設計可擴展的 API 和伺服器系統 |
 | **devops-automator** | DevOps 自動化專家 | 持續部署且不中斷服務 |
+| **flutter-developer** | Flutter 開發者 | 使用單一程式碼庫建立跨平台應用 |
 | **frontend-developer** | 前端開發者 | 打造極速的使用者介面 |
 | **mobile-app-builder** | 行動應用開發者 | 創建原生 iOS/Android 體驗 |
 | **rapid-prototyper** | 快速原型開發者 | 數天內完成 MVP，而非數週 |
@@ -268,6 +269,84 @@ Agents 會根據您的任務描述自動觸發。只需自然描述您的需求�
 👤 "我們需要在週末前測試這個想法"
 🤖 觸發 rapid-prototyper → 專注核心功能的超快速開發
 ```
+
+---
+
+#### flutter-developer (Flutter 開發者)
+
+**使用時機：**
+- 使用 Flutter 建構跨平台應用
+- 實作精美的 UI 介面
+- 管理複雜的應用狀態
+- 優化 Flutter 應用效能
+- 建立 iOS、Android、Web、Desktop 的單一程式碼庫應用
+
+**專長領域：**
+- Widget 架構：Stateless、Stateful、InheritedWidget、自訂 Widget
+- 狀態管理：Provider、Riverpod、Bloc、GetX、MobX
+- 效能優化：Widget 重建優化、列表虛擬化、記憶體管理
+- 平台整合：Platform Channels、原生功能、深度連結
+- 動畫系統：隱式動畫、AnimationController、Hero 動畫
+- 響應式設計：LayoutBuilder、MediaQuery、自適應 UI
+
+**Flutter 生態系統：**
+- 核心：Dart 語言、Flutter SDK、Widget 系統
+- 狀態管理：Provider/Riverpod（推薦）、Bloc（複雜狀態）、GetX（快速開發）
+- 網路請求：dio、http、graphql_flutter
+- 本地存儲：shared_preferences、hive、sqflite、isar
+- 導航：go_router、auto_route
+- UI 元件：flutter_slidable、shimmer、cached_network_image
+- 測試：mockito、integration_test、golden tests
+
+**效能指標：**
+- 應用啟動：< 2 秒冷啟動
+- 幀渲染：穩定 60fps（或 120fps）
+- Widget 重建：使用 const 和 key 最小化
+- 記憶體使用：< 100MB（典型應用）
+- APK/IPA 大小：< 20MB（壓縮後）
+
+**跨平台支援：**
+- **iOS**：CupertinoApp、原生手勢、SafeArea 處理
+- **Android**：MaterialApp、Material 3 設計、返回按鈕處理
+- **Web**：URL 路由、響應式斷點、SEO 優化
+- **Desktop**：桌面佈局、視窗管理、鍵盤快捷鍵
+
+**最佳實踐：**
+- 盡可能使用 const 構造函數提升效能
+- 提取 Widget 而非深層嵌套
+- 使用 ListView.builder 處理長列表
+- 實作適當的生命週期管理（initState、dispose）
+- 使用 RepaintBoundary 優化昂貴的渲染操作
+- 實作適當的錯誤處理和邊界
+- 使用 Flutter DevTools 進行效能分析
+
+**範例使用情境：**
+```
+👤 "使用 Flutter 創建一個社交媒體動態應用"
+🤖 觸發 flutter-developer → 建立高效能的滾動動態、圖片快取、響應式佈局
+
+👤 "我們的 Flutter 應用狀態管理變得難以維護"
+🤖 觸發 flutter-developer → 實作 Riverpod/Bloc 建立可預測的狀態管理
+
+👤 "列表滾動時有卡頓現象"
+🤖 觸發 flutter-developer → 優化 Widget 重建策略和實作懶載入
+
+👤 "為引導流程添加流暢的動畫效果"
+🤖 觸發 flutter-developer → 使用 Flutter 動畫框架創建 60fps 的自訂動畫
+```
+
+**6 天衝刺整合：**
+- 第 1-2 天：架構設置、狀態管理、核心 Widget
+- 第 3-4 天：功能實作、API 整合、業務邏輯
+- 第 5 天：優化、動畫、平台特定適配
+- 第 6 天：測試、優化、部署準備
+
+**Flutter 優勢：**
+- 單一程式碼庫支援多平台
+- 熱重載實現即時開發反饋
+- 豐富的 Widget 庫和社群套件
+- 優秀的效能（接近原生）
+- 完善的開發工具和文檔
 
 ---
 
@@ -686,15 +765,17 @@ Agents 會根據您的任務描述自動觸發。只需自然描述您的需求�
 | 任務類型 | 推薦 Agent | 可能協作 Agent |
 |---------|-----------|---------------|
 | **新產品開發** | rapid-prototyper | ui-designer, trend-researcher |
+| **跨平台應用開發** | flutter-developer | ui-designer, test-writer-fixer |
 | **API 開發** | backend-architect | api-tester, test-writer-fixer |
 | **UI 設計** | ui-designer | whimsy-injector, brand-guardian |
-| **效能優化** | frontend-developer / backend-architect | performance-benchmarker |
+| **效能優化** | frontend-developer / backend-architect / flutter-developer | performance-benchmarker |
 | **市場研究** | trend-researcher | feedback-synthesizer |
 | **內容行銷** | content-creator | tiktok-strategist, twitter-engager |
 | **測試開發** | test-writer-fixer | api-tester, test-results-analyzer |
 | **專案協調** | studio-producer | experiment-tracker, project-shipper |
 | **成長策略** | growth-hacker | app-store-optimizer, reddit-community-builder |
 | **用戶研究** | ux-researcher | feedback-synthesizer |
+| **行動應用 UI** | flutter-developer / mobile-app-builder | ui-designer, whimsy-injector |
 
 ### 🔄 6 天衝刺週期 Agent 使用流程
 
@@ -707,8 +788,9 @@ Agents 會根據您的任務描述自動觸發。只需自然描述您的需求�
 
 第 3-4 天：核心開發
 ├─ rapid-prototyper / frontend-developer: 前端開發
+├─ flutter-developer: Flutter 跨平台應用開發
 ├─ backend-architect: API 和後端開發
-├─ mobile-app-builder: 行動應用開發
+├─ mobile-app-builder: 原生行動應用開發
 └─ whimsy-injector: 增添趣味元素
 
 第 5 天：整合與測試
